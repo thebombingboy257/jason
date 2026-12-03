@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My First Website</title>
+</head>
+
+<body>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#audio">Audio</a>
+        <a href="#video">Video</a>
+        <a href="#about">About Us</a>
+        <a href="#services">Our Services</a>
+        <a href="#courses">Our Courses</a>
+    </nav>
+
+    <h1 id="home">Welcome to My First Website</h1>
+
+    <p>My name is Akhimien Jason.</p>
+    <p>I am a Computer Science student at Babcock University.</p>
+
+    <h2 id="audio">Audio Section</h2>
+    <p>Listen to our university audio:</p>
+    <audio controls>
+        <source src="anthem.mp3" type="audio/mpeg">
+        Your browser does not support audio.
+    </audio>
+
+    <h2 id="video">Video &amp; Image Section</h2>
+    <p>Watch our university welcome video and take a look at our photo:</p>
+    <img src="marcus-rashford-iu-1920x1080.jpg" alt="Marcus Rashford" width="800">
+    <br>
+
+    <video width="800" controls>
+        <source src="welcome.mp4" type="video/mp4">
+        Your browser does not support video.
+    </video>
+
+    <h2>Our Website Sections</h2>
+
+    <div id="about">
+        <h3>About Us</h3>
+        <p>We are a group of Computer Science students at Babcock University learning web development with HTML.</p>
+        <p><a href="#home">Back to top</a></p>
+    </div>
+
+    <div id="services">
+        <h3>Our Services</h3>
+        <ul>
+            <li>Website design</li>
+            <li>Web page development</li>
+            <li>Basic IT support</li>
+        </ul>
+        <p><a href="#home">Back to top</a></p>
+    </div>
+
+    <div id="courses">
+        <h3>Our Courses</h3>
+        <ol>
+            <li>COS 101 Practical</li>
+            <li>COS 101</li>
+            <li>STA 111</li>
+            <li>GST 111</li>
+            <li>BU GST 105</li>
+            <li>BU COS 107</li>
+            <li>MTH 101</li>
+            <li>PHY 107</li>
+            <li>PHY 101</li>
+        </ol>
+        <p><a href="#home">Back to top</a></p>
+    </div>
+
+    <h2>Student Information</h2>
+    <table border="1">
+        <tr>
+            <th>S/N</th>
+            <th>Name</th>
+            <th>Matric Number</th>
+            <th>Department</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>Afolabi Olufemi Olalekan</td>
+            <td>26/0265</td>
+            <td>Computer Science</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Agbomabiwon Oluwamosope Fatah</td>
+            <td>26/0270</td>
+            <td>Computer Science</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>Agugbom henry chukwuemeka</td>
+            <td>26/0897</td>
+            <td>Computer Science</td>
+        </tr>
+        <tr>
+            <td>4</td>
+            <td>Aguguom Theophilus Chukwuebuka</td>
+            <td>26/0374</td>
+            <td>Computer Science</td>
+        </tr>
+        <tr>
+            <td>5</td>
+            <td>Airiavbere Olumese Jeremy</td>
+            <td>26/0389</td>
+            <td>Computer Science</td>
+        </tr>
+        <tr>
+            <td>6</td>
+            <td>Ajafun Abraham</td>
+            <td>26/1161</td>
+            <td>Computer Science</td>
+        </tr>
+        <tr>
+            <td>7</td>
+            <td>Ajayi Obaloluwa Samson</td>
+            <td>26/0131</td>
+            <td>Computer Science</td>
+        </tr>
+        <tr>
+            <td>8</td>
+            <td>Ajediran Ifeoluwa Ayobami</td>
+            <td>26/1922</td>
+            <td>Computer Science</td>
+        </tr>
+        <tr>
+            <td>9</td>
+            <td>Akhimien Jason Ehinome</td>
+            <td>26/0883</td>
+            <td>Computer Science</td>
+        </tr>
+        <tr>
+            <td>10</td>
+            <td>Akinleye Matthew Adedoyin</td>
+            <td>26/0660</td>
+            <td>Computer Science</td>
+        </tr>
+    </table>
+
+    <h2>HTML FORMS</h2>
+    <form>
+        <label for="fullname">Full Name:</label>
+        <input type="text" id="fullname" name="fullname" placeholder="Enter your name">
+
+        <br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email">
+
+        <br><br>
+
+        <label>Gender:</label>
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label>
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">Male</label>
+
+        <br><br>
+
+        <label for="department">Department:</label>
+        <select id="department" name="department">
+            <option value="Computer Science">Computer Science</option>
+            <option value="Software Engineering">Software Engineering</option>
+            <option value="Information Technology">Information Technology</option>
+            <option value="Cyber Security">Cyber Security</option>
+        </select>
+
+        <br><br>
+
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" placeholder="Enter your message"></textarea>
+
+        <br><br>
+
+        <input type="checkbox" id="terms" name="terms">
+        <label for="terms">I agree to the terms</label>
+
+        <br><br>
+
+        <input type="submit" value="Submit">
+    </form>
+
+    <h2>HTML SEMANTIC TAGS</h2>
+
+    <header>
+        <h3>Welcome to Our Website</h3>
+        <p>Learning HTML and Web Development</p>
+    </header>
+
+    <main>
+        <section>
+            <h3>About HTML</h3>
+            <p>HTML is used to create and structure web pages.</p>
+        </section>
+
+        <article>
+            <h3>Importance of HTML</h3>
+            <p>HTML helps developers organize webpage content.</p>
+        </article>
+
+        <aside>
+            <p>HTML stands for HyperText Markup Language.</p>
+        </aside>
+    </main>
+
+    <footer>
+        <p>BU-COSC 107 Group Assignment</p>
+    </footer>
+
+    <h2>HTML ENTITIES</h2>
+    <p>Less than: &lt;</p>
+    <p>Greater than:  &gt;</p>
+    <p>Ampersand: &amp;</p>
+    <p>Copyright: &copy;</p>
+    <p>Registered trademark: &reg;</p>
+    <p>Non-breaking space: Hello&nbsp;World</p>
+    <p>Quotation mark: &quot;HTML is interesting&quot;</p>
+</body>
+</html>
